@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Prakash Roshan | Commerce student, finance and film</title>
+<meta name="description" content="Roshan is a B.Com final-year student at St. Xavier's College, Palayamkottai. Financial analysis, Excel, Tally, leadership. Applying for higher studies.">
+<meta name="theme-color" content="#0b0a12">
+<link rel="canonical" href="https://Prakash-roshan-portfolio.vercel.app">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;800&family=Tilt+Neon&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0b0a12;--surf:#16141f;--surf2:#1f1c2c;--tx:#f2efff;--mut:#b9b4d6;--pink:#ff3fd8;--cyan:#36f1ff;--pinkd:#8a1f77;--cyand:#12707a;
+--glowp:0 0 4px #ffd1f6,0 0 12px var(--pink),0 0 28px var(--pink),0 0 60px #b3249a;
+--glowc:0 0 4px #d8fcff,0 0 12px var(--cyan),0 0 28px var(--cyan),0 0 60px #1a98a3}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;scrollbar-color:var(--pink) var(--bg)}
+::-webkit-scrollbar{width:10px}::-webkit-scrollbar-track{background:var(--bg)}::-webkit-scrollbar-thumb{background:var(--pinkd);border-radius:6px;border:2px solid var(--bg)}
+body{background:var(--bg);color:var(--tx);font:400 1.0625rem/1.65 Manrope,system-ui,sans-serif;overflow-x:hidden;
+background-image:linear-gradient(rgba(255,255,255,.025) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.025) 1px,transparent 1px);background-size:48px 48px}
+h1,h2,h3,.neon{font-family:"Tilt Neon",Impact,sans-serif;font-weight:400;line-height:1.05}
+a{color:var(--cyan)}
+:focus-visible{outline:3px solid var(--cyan);outline-offset:3px;border-radius:4px}
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+section{padding:84px 0;position:relative}
+.sr{position:absolute;left:-999px}
+/* neon helpers */
+.p{color:#ffe9fa;text-shadow:var(--glowp)}.c{color:#e6feff;text-shadow:var(--glowc)}
+.tube{display:inline-block;padding:.35em .9em;border:3px solid var(--pink);border-radius:14px;box-shadow:0 0 10px var(--pink),inset 0 0 10px var(--pinkd)}
+.tube.cy{border-color:var(--cyan);box-shadow:0 0 10px var(--cyan),inset 0 0 10px var(--cyand)}
+.title{font-size:clamp(2rem,7vw,3.4rem);margin-bottom:32px;display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+.title .tube{font-size:inherit}
+.panel{background:var(--surf);border-radius:16px;padding:26px;border:1px solid #2b2740;position:relative}
+.panel p,.panel li{color:var(--tx);text-shadow:none}
+.mut{color:var(--mut)}
+/* tiles + cables */
+.tiles{background-image:linear-gradient(#ffffff0d 2px,transparent 2px),linear-gradient(90deg,#ffffff0d 2px,transparent 2px);background-size:36px 36px;background-color:var(--surf)}
+.cable{position:absolute;top:-30px;width:2px;height:40px;background:#3a3552}
+.cable::after{content:"";position:absolute;bottom:-4px;left:-3px;width:8px;height:8px;border-radius:50%;background:#3a3552}
+/* reveal */
+.rv{opacity:0;transform:translateY(24px);transition:opacity .7s,transform .7s}
+.rv.in{opacity:1;transform:none}
+html:not(.js) .rv{opacity:1;transform:none}
+/* buttons */
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 26px;font:800 1rem Manrope,sans-serif;text-decoration:none;border-radius:999px;border:2px solid var(--pink);color:var(--tx);background:var(--surf);transition:transform .15s;cursor:pointer}
+.btn:hover{transform:translateY(-3px) scale(1.04);box-shadow:0 0 18px var(--pink)}
+.btn:active{transform:scale(.95)}
+.btn.cy{border-color:var(--cyan)}.btn.cy:hover{box-shadow:0 0 18px var(--cyan)}
+/* OPENING */
+#intro{position:fixed;inset:0;z-index:100;display:none;align-items:center;justify-content:center;pointer-events:none}
+.js #intro{display:flex}
+.bar{position:absolute;left:0;right:0;height:50.5%;background:#000;animation-duration:.7s;animation-delay:1.7s;animation-fill-mode:forwards;animation-timing-function:cubic-bezier(.7,0,.2,1)}
+.bar.t{top:0;animation-name:up}.bar.b{bottom:0;animation-name:down}
+@keyframes up{to{transform:translateY(-101%)}}@keyframes down{to{transform:translateY(101%)}}
+#intro .nm{position:relative;font-size:clamp(1.3rem,6vw,2.6rem);letter-spacing:.9em;color:#ffe9fa;text-shadow:var(--glowp);opacity:0;animation:nm 1.9s forwards}
+@keyframes nm{0%{opacity:0;letter-spacing:.9em}35%{opacity:1}85%{opacity:1;letter-spacing:.12em}100%{opacity:0;letter-spacing:.1em}}
+#skip{position:absolute;right:16px;bottom:16px;pointer-events:auto;z-index:2;min-height:44px;min-width:44px;padding:0 18px;border-radius:999px;border:2px solid var(--cyan);background:#000;color:var(--tx);font:800 .9rem Manrope,sans-serif;cursor:pointer}
+#intro.done{display:none}
+/* HERO */
+#hero{min-height:100svh;padding:0;display:flex;align-items:flex-end;overflow:hidden}
+#scene{position:absolute;inset:0}
+#scene svg{position:absolute;left:-5%;width:110%;bottom:0;height:100%}
+.layer{will-change:transform}
+.hero-in{position:relative;z-index:2;padding:110px 20px 120px;width:100%;max-width:1080px;margin:0 auto}
+.hero-in h1{font-size:clamp(3.2rem,17vw,9.5rem);line-height:.92;color:#ffe9fa;text-shadow:var(--glowp);animation:fl 1.4s 2.1s both}
+.js .hero-in h1{opacity:0}
+html:not(.js) .hero-in h1,.nomo .hero-in h1{opacity:1;animation:none}
+.hero-in h1 span{display:block;color:#e6feff;text-shadow:var(--glowc)}
+@keyframes fl{0%{opacity:0}8%{opacity:1}12%{opacity:.1}20%{opacity:.9}26%{opacity:.2}34%{opacity:1}40%{opacity:.4}100%{opacity:1}}
+.one{font-size:clamp(1.15rem,3.6vw,1.6rem);font-weight:800;max-width:30ch;margin:22px 0 28px;background:#0b0a12cc;padding:10px 14px;border-radius:10px;display:inline-block}
+.cta{display:flex;gap:14px;flex-wrap:wrap}
+/* NOW PLAYING */
+.np{position:relative;z-index:2;margin-top:34px;max-width:360px;background:var(--surf);border:2px solid var(--cyan);border-radius:18px;padding:16px;display:grid;grid-template-columns:64px 1fr;gap:14px;box-shadow:0 0 16px #36f1ff55}
+.disc{width:64px;height:64px;border-radius:50%;background:radial-gradient(circle,var(--bg) 0 10%,var(--pink) 11% 14%,#2a2340 15% 100%);animation:spin 6s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+.np small{color:var(--mut);display:block;font-weight:600;font-size:.82rem}
+.np b{display:block;font-size:1.05rem;min-height:1.6em}
+.eq{display:flex;gap:3px;align-items:flex-end;height:22px;margin-top:6px}
+.eq i{width:5px;height:22px;background:var(--cyan);transform-origin:bottom;animation:eq 1s ease-in-out infinite alternate;border-radius:2px}
+.eq i:nth-child(2){animation-duration:.7s;background:var(--pink)}.eq i:nth-child(3){animation-duration:1.2s}.eq i:nth-child(4){animation-duration:.55s;background:var(--pink)}.eq i:nth-child(5){animation-duration:.9s}
+@keyframes eq{from{transform:scaleY(.2)}to{transform:scaleY(1)}}
+.prog{grid-column:1/-1;height:6px;background:#2b2740;border-radius:3px;overflow:hidden}
+.prog i{display:block;height:100%;background:var(--pink);transform-origin:left;transform:scaleX(0);animation:pg 6s linear infinite}
+@keyframes pg{to{transform:scaleX(1)}}
+.tabs{grid-column:1/-1;display:flex;gap:8px;flex-wrap:wrap}
+.tabs button{min-height:44px;padding:0 14px;border-radius:999px;border:1px solid var(--cyan);background:none;color:var(--tx);font:600 .85rem Manrope;cursor:pointer}
+.tabs button[aria-pressed=true]{background:var(--cyan);color:#06222a}
+/* ABOUT window */
+.shop{display:grid;gap:24px;grid-template-columns:1fr}
+.window{border:6px solid #2b2740;border-radius:10px 10px 0 0;padding:0}
+.awning{height:34px;background:repeating-linear-gradient(90deg,var(--pinkd) 0 28px,var(--surf2) 28px 56px);border-radius:6px 6px 0 0}
+.window .in{padding:26px}
+.words{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}
+.words span{padding:6px 16px;border:2px solid var(--cyan);border-radius:999px;font-weight:800}
+/* SKILLS */
+.grid{display:grid;gap:18px;grid-template-columns:1fr}
+.sign{background:var(--bg);border:2px solid #2b2740;border-radius:14px;padding:22px;text-align:center}
+.sign h3{font-size:1.9rem;margin-bottom:10px}
+.sign.off h3{color:#6a6584;text-shadow:none}
+.sign button{all:unset;cursor:pointer;display:block;width:100%;min-height:44px}
+.sign:hover{transform:translateY(-4px)}
+.sign{transition:transform .2s}
+.sign ul{list-style:none;padding:0;margin-top:12px}
+.sign li{color:var(--tx);padding:3px 0}
+.star{color:var(--cyan);font-weight:800}
+/* PROJECTS */
+.shopfront{margin-bottom:34px}
+.shopfront .awning{background:repeating-linear-gradient(90deg,var(--cyand) 0 28px,var(--surf2) 28px 56px)}
+.shopfront:nth-child(even) .awning{background:repeating-linear-gradient(90deg,var(--pinkd) 0 28px,var(--surf2) 28px 56px)}
+.shopfront h3{font-size:clamp(1.6rem,5vw,2.2rem);margin-bottom:12px}
+.shopfront dl{display:grid;gap:14px;margin:16px 0}
+.shopfront dt{font-weight:800;color:var(--cyan)}
+.shopfront dd{margin:0}
+.chips{display:flex;gap:8px;flex-wrap:wrap;list-style:none;padding:0}
+.chips li{background:var(--surf2);padding:4px 12px;border-radius:6px;font-size:.9rem}
+.shopfront{transition:transform .25s}.shopfront:hover{transform:translateY(-6px)}
+/* JOURNEY */
+.street{list-style:none;padding:0 0 0 34px;position:relative}
+.street::before{content:"";position:absolute;left:10px;top:0;bottom:0;width:4px;background:var(--cyan);box-shadow:0 0 12px var(--cyan);border-radius:2px}
+.street li{position:relative;margin-bottom:26px}
+.street li::before{content:"";position:absolute;left:-32px;top:20px;width:20px;height:20px;border-radius:50%;background:var(--bg);border:4px solid var(--pink);box-shadow:0 0 10px var(--pink)}
+.addr{font-family:"Tilt Neon";color:var(--pink);font-size:1.2rem}
+/* BEYOND */
+.beyond{display:grid;gap:18px;grid-template-columns:1fr}
+.beyond .panel svg{width:64px;height:64px;margin-bottom:10px}
+.beyond h3{font-size:1.7rem;margin-bottom:6px}
+/* CONTACT */
+#contact{text-align:center}
+.open{display:inline-block;margin:10px auto 30px;font-family:"Tilt Neon";font-size:clamp(3.4rem,18vw,8rem);padding:.1em .45em;border:6px solid var(--pink);border-radius:24px;color:#ffe9fa;text-shadow:var(--glowp);box-shadow:0 0 16px var(--pink),inset 0 0 16px var(--pinkd);animation:buzz 5s infinite;cursor:pointer;background:none}
+@keyframes buzz{0%,92%,100%{opacity:1}93%{opacity:.5}94%{opacity:1}96%{opacity:.6}97%{opacity:1}}
+.open:active{transform:scale(.96)}
+.links{display:flex;gap:14px;justify-content:center;flex-wrap:wrap}
+.looks{background:var(--surf);}
+footer{padding:46px 20px 40px;text-align:center;border-top:2px solid #2b2740;background:var(--surf)}
+footer p{color:var(--mut)}
+.puddle{height:28px;margin-top:16px;background:radial-gradient(ellipse at center,#ff3fd855,transparent 70%)}
+@media(min-width:760px){.shop{grid-template-columns:1.3fr 1fr}.grid{grid-template-columns:repeat(3,1fr)}.shopfront dl{grid-template-columns:1fr 1fr}.beyond{grid-template-columns:repeat(3,1fr)}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}.rv{opacity:1;transform:none}.js .hero-in h1{opacity:1}#intro{display:none!important}.prog i{transform:scaleX(.6)}}
+</style>
+</head>
+<body>
+<a class="sr" href="#about">Skip to content</a>
+
+<div id="intro" aria-label="Opening title">
+  <div class="bar t"></div><div class="bar b"></div>
+  <div class="nm" aria-hidden="true">PRAKASH ROSHAN</div>
+  <button id="skip" type="button">Skip</button>
+</div>
+
+<header>
+<section id="hero" aria-label="Introduction">
+  <div id="scene" aria-hidden="true">
+    <!-- background layer: far skyline -->
+    <svg class="layer" data-d="6" viewBox="0 0 1200 800" preserveAspectRatio="xMidYMax slice">
+      <rect width="1200" height="800" fill="#0b0a12"/>
+      <g fill="#16141f"><rect x="40" y="330" width="130" height="470"/><rect x="190" y="230" width="110" height="570"/><rect x="330" y="380" width="150" height="420"/><rect x="520" y="200" width="120" height="600"/><rect x="680" y="340" width="160" height="460"/><rect x="880" y="260" width="120" height="540"/><rect x="1030" y="360" width="150" height="440"/></g>
+      <g fill="#36f1ff" opacity=".55"><rect x="210" y="270" width="10" height="14"/><rect x="250" y="320" width="10" height="14"/><rect x="540" y="250" width="10" height="14"/><rect x="590" y="330" width="10" height="14"/><rect x="900" y="300" width="10" height="14"/><rect x="940" y="380" width="10" height="14"/><rect x="60" y="380" width="10" height="14"/></g>
+    </svg>
+    <!-- midground: shop fronts + signs -->
+    <svg class="layer" data-d="14" viewBox="0 0 1200 800" preserveAspectRatio="xMidYMax slice">
+      <g fill="#1f1c2c"><rect x="0" y="470" width="280" height="330"/><rect x="900" y="440" width="300" height="360"/></g>
+      <rect x="20" y="500" width="240" height="70" rx="8" fill="none" stroke="#36f1ff" stroke-width="5"/>
+      <rect x="930" y="480" width="240" height="70" rx="8" fill="none" stroke="#ff3fd8" stroke-width="5"/>
+      <path d="M55 535h170M965 515h170" stroke="#fff" stroke-opacity=".7" stroke-width="3"/>
+      <path d="M0 460L1200 430" stroke="#3a3552" stroke-width="3" fill="none"/><path d="M0 478Q600 560 1200 450" stroke="#3a3552" stroke-width="2" fill="none"/>
+    </svg>
+    <!-- foreground: wet street + lamp -->
+    <svg class="layer" data-d="28" viewBox="0 0 1200 800" preserveAspectRatio="xMidYMax slice">
+      <rect y="690" width="1200" height="110" fill="#100e18"/>
+      <ellipse cx="260" cy="745" rx="200" ry="14" fill="#36f1ff" opacity=".18"/><ellipse cx="980" cy="745" rx="220" ry="14" fill="#ff3fd8" opacity=".2"/>
+      <rect x="1090" y="380" width="10" height="320" fill="#2b2740"/><circle cx="1095" cy="372" r="14" fill="#f2efff"/>
+    </svg>
+  </div>
+  <div class="hero-in">
+    <h1>Prakash<span>Roshan</span></h1>
+    <p class="one">I turn numbers into decisions.</p>
+    <div class="cta">
+      <a class="btn" href="#projects">See my work</a>
+      <a class="btn cy" href="#contact">Say hi</a>
+    </div>
+    <!-- SIGNATURE: Now playing card -->
+    <div class="np" role="group" aria-label="Now playing">
+      <div class="disc" aria-hidden="true"></div>
+      <div><small id="npLabel">Currently building</small><b id="npText">An Excel dashboard for campus budgets</b>
+        <div class="eq" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div></div>
+      <div class="prog" aria-hidden="true"><i></i></div>
+      <div class="tabs">
+        <button type="button" data-l="Currently building" data-t="An Excel dashboard for campus budgets" aria-pressed="true">Building</button>
+        <button type="button" data-l="Currently learning" data-t="Financial modelling, one ratio at a time" aria-pressed="false">Learning</button>
+        <button type="button" data-l="Currently listening to" data-t="Late-night film scores" aria-pressed="false">Listening</button>
+      </div>
+    </div>
+  </div>
+</section>
+</header>
+
+<main>
+<section id="about"><div class="wrap">
+  <h2 class="title"><span class="tube cy c">About</span></h2>
+  <div class="shop rv">
+    <div class="window panel tiles">
+      <div class="awning"></div>
+      <div class="in">
+        <p><strong>I'm Roshan.</strong> Third-year B.Com at St. Xavier's College (Autonomous), Palayamkottai, Tirunelveli. I read balance sheets for fun. I lead rooms. I finish what I start.</p>
+        <p style="margin-top:12px"><!-- EDIT: sample -->I check every figure twice. Then once more. Clean books win trust, and trust wins everything else.</p>
+        <div class="words"><span>Hardworking</span><span>Energetic</span><span>Detail-obsessed</span></div>
+      </div>
+    </div>
+    <div class="panel">
+      <h3 style="font-size:1.6rem;margin-bottom:10px" class="neon">Next stop</h3>
+      <p>Higher studies in commerce and finance. I'm ready for the next level.</p>
+    </div>
+  </div>
+</div></section>
+
+<section id="skills"><div class="wrap">
+  <h2 class="title"><span class="tube c">Skills</span></h2>
+  <p class="mut" style="margin:-16px 0 22px">Tap a sign to flip the switch.</p>
+  <div class="grid">
+    <div class="sign rv"><button type="button" aria-pressed="true"><h3 class="p">Finance</h3></button><ul><li><span class="star">Strongest.</span> Excel</li><li>Tally</li><li>Typewriting</li></ul></div>
+    <div class="sign rv"><button type="button" aria-pressed="true"><h3 class="c">People</h3></button><ul><li><span class="star">Strongest.</span> Leadership</li><li>Public speaking</li></ul></div>
+    <div class="sign rv"><button type="button" aria-pressed="true"><h3 class="p">Web</h3></button><ul><li>HTML &amp; CSS</li><li>This site, hand-built</li></ul></div>
+  </div>
+</div></section>
+
+<section id="projects"><div class="wrap">
+  <h2 class="title"><span class="tube c">Projects</span></h2>
+  <article class="shopfront panel tiles rv"><div class="awning"></div>
+    <div style="padding-top:20px"><h3 class="p">Bosch Financial Analysis</h3>
+    <dl><div><dt>Problem</dt><dd>Raw company numbers don't tell you where the money goes.</dd></div>
+    <div><dt>What I built</dt><dd>A financial analysis during my Bosch internship. I broke down the figures and turned them into clear findings. <!-- EDIT: sample --><span>Findings went to my team lead for review.</span></dd></div></dl>
+    <ul class="chips"><li>Excel</li><li>Financial analysis</li></ul>
+    <p style="margin-top:14px"><!-- EDIT: sample --><a href="#">Read the write-up</a></p></div></article>
+  <!-- EDIT: sample -->
+  <article class="shopfront panel tiles rv"><div class="awning"></div>
+    <div style="padding-top:20px"><h3 class="c">Campus Budget Tracker</h3>
+    <dl><div><dt>Problem</dt><dd>Club budgets lived in scattered chats. Nobody knew what was left.</dd></div>
+    <div><dt>What I built</dt><dd>One Excel workbook with live balances, category totals and a monthly summary sheet.</dd></div>
+    <div><dt>Outcome</dt><dd>Three student clubs now run on it.</dd></div></dl>
+    <ul class="chips"><li>Excel</li><li>Pivot tables</li><li>Tally</li></ul>
+    <p style="margin-top:14px"><a href="#">View the sheet</a></p></div></article>
+  <!-- EDIT: sample -->
+  <article class="shopfront panel tiles rv"><div class="awning"></div>
+    <div style="padding-top:20px"><h3 class="p">Local Shop Ledger Clinic</h3>
+    <dl><div><dt>Problem</dt><dd>Small shops near campus kept books on paper and lost track of credit.</dd></div>
+    <div><dt>What I built</dt><dd>A simple Tally setup and a one-page guide, taught in person.</dd></div>
+    <div><dt>Outcome</dt><dd>Five shop owners now close their books weekly.</dd></div></dl>
+    <ul class="chips"><li>Tally</li><li>Public speaking</li><li>Teaching</li></ul>
+    <p style="margin-top:14px"><a href="#">See the guide</a></p></div></article>
+</div></section>
+
+<section id="journey"><div class="wrap">
+  <h2 class="title"><span class="tube c">Journey</span></h2>
+  <ol class="street">
+    <li class="panel rv"><span class="addr">Internship Row</span><h3 style="font-size:1.4rem">Bosch, financial analysis intern</h3><p>Worked with real company numbers and delivered a working analysis.</p></li>
+    <li class="panel rv"><span class="addr">College Road</span><h3 style="font-size:1.4rem">B.Com, St. Xavier's College (Autonomous)</h3><p>Palayamkottai, Tirunelveli. Third year.</p></li>
+    <li class="panel rv"><span class="addr">Certificate Lane</span><h3 style="font-size:1.4rem">Tally, Typewriting, Excel</h3><p>Three certifications. Practical skills employers use every day.</p></li>
+    <!-- EDIT: sample -->
+    <li class="panel rv"><span class="addr">Council Court</span><h3 style="font-size:1.4rem">Commerce association, student coordinator</h3><p>Ran events, led a team of volunteers, and kept every rupee accounted for.</p></li>
+  </ol>
+</div></section>
+
+<section id="beyond"><div class="wrap">
+  <h2 class="title"><span class="tube c">Beyond code</span></h2>
+  <div class="beyond">
+    <div class="panel rv"><svg viewBox="0 0 64 64" fill="none" stroke="#ff3fd8" stroke-width="4" stroke-linecap="round" aria-hidden="true"><path d="M24 44V14l26-6v30"/><circle cx="18" cy="46" r="7"/><circle cx="44" cy="40" r="7"/></svg><h3 class="p">Music</h3><p>Sound sets my pace. I write, I listen, I replay.</p></div>
+    <div class="panel rv"><svg viewBox="0 0 64 64" fill="none" stroke="#36f1ff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="18" width="36" height="28" rx="4"/><path d="M44 28l12-8v24l-12-8"/></svg><h3 class="c">Film-making</h3><p>I frame the shot, cut the scene, tell the story.</p></div>
+    <div class="panel rv"><svg viewBox="0 0 64 64" fill="none" stroke="#ff3fd8" stroke-width="4" stroke-linecap="round" aria-hidden="true"><path d="M8 32h48M14 20v24M50 20v24M22 24v16M42 24v16"/></svg><h3 class="p">Fitness</h3><p>Daily reps. Discipline in the gym carries over to everything.</p></div>
+  </div>
+</div></section>
+
+<section id="contact"><div class="wrap">
+  <h2 class="title" style="justify-content:center"><span class="tube c">Contact</span></h2>
+  <button class="open" id="open" type="button" aria-label="Open sign. Tap to flicker.">OPEN</button>
+  <p style="margin-bottom:26px;font-size:1.2rem;font-weight:800">Hiring? Admitting? Collaborating? The door is open.</p>
+  <div class="links">
+    <a class="btn" href="mailto:prakashroshan52@gmail.com">Email me</a>
+    <!-- EDIT: sample (check your real LinkedIn URL) -->
+    <a class="btn cy" href="https://www.linkedin.com/in/prakash-roshan" rel="noopener">LinkedIn</a>
+    <!-- EDIT: sample (check your real GitHub URL) -->
+    <a class="btn cy" href="https://github.com/prakash-roshan" rel="noopener">GitHub</a>
+  </div>
+</div></section>
+</main>
+
+<footer>
+  <p class="neon c" style="font-size:1.6rem;margin-bottom:6px">Prakash Roshan</p>
+  <p>&copy; <span id="yr">2026</span>. Built by hand in the neon.</p>
+  <div class="puddle" aria-hidden="true"></div>
+  <p><a href="#hero">Back to the top</a></p>
+</footer>
+
+<script>
+(function(){
+var d=document,h=d.documentElement,mo=matchMedia('(prefers-reduced-motion:reduce)').matches;
+h.classList.add('js'); if(mo)h.classList.add('nomo');
+d.getElementById('yr').textContent=new Date().getFullYear();
+/* opening */
+var intro=d.getElementById('intro');
+function end(){intro.classList.add('done')}
+if(mo){end()}else{
+ var t=setTimeout(end,2450);
+ d.getElementById('skip').addEventListener('click',function(){clearTimeout(t);end();h.classList.add('nomo')});
+}
+/* reveal */
+var els=d.querySelectorAll('.rv');
+if('IntersectionObserver' in window){
+ var io=new IntersectionObserver(function(e){e.forEach(function(x){if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}})},{threshold:.15});
+ els.forEach(function(e){io.observe(e)});
+}else{els.forEach(function(e){e.classList.add('in')})}
+/* parallax */
+if(!mo){
+ var L=d.querySelectorAll('.layer'),mx=0,sy=0,tick=false;
+ function draw(){tick=false;L.forEach(function(l){var k=+l.dataset.d;l.style.transform='translate3d('+(mx*k)+'px,'+(sy*k*.15)+'px,0)'})}
+ function req(){if(!tick){tick=true;requestAnimationFrame(draw)}}
+ addEventListener('pointermove',function(e){mx=(e.clientX/innerWidth-.5)*-1;req()},{passive:true});
+ addEventListener('scroll',function(){sy=Math.min(scrollY,innerHeight);req()},{passive:true});
+}
+/* now playing */
+var lab=d.getElementById('npLabel'),txt=d.getElementById('npText'),tb=d.querySelectorAll('.tabs button');
+tb.forEach(function(b){b.addEventListener('click',function(){tb.forEach(function(x){x.setAttribute('aria-pressed','false')});b.setAttribute('aria-pressed','true');lab.textContent=b.dataset.l;txt.textContent=b.dataset.t})});
+/* skills: flip the switch */
+d.querySelectorAll('.sign button').forEach(function(b){b.addEventListener('click',function(){
+ var on=b.getAttribute('aria-pressed')==='true';b.setAttribute('aria-pressed',on?'false':'true');b.closest('.sign').classList.toggle('off',on);
+ var h3=b.querySelector('h3');h3.style.textShadow=on?'none':'';
+})});
+/* OPEN sign flicker */
+var o=d.getElementById('open');
+o.addEventListener('click',function(){if(mo)return;o.animate([{opacity:1},{opacity:.1},{opacity:1},{opacity:.3},{opacity:1},{opacity:.6},{opacity:1}],{duration:700})});
+})();
+</script>
+</body>
+</html>
